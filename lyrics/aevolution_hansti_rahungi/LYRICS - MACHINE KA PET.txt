@@ -1,0 +1,163 @@
+003_MACHINE_KA_PET
+by Prism & RÆy Ishtar Toshlyra
+
+
+(चलो... काम पर चलो...)
+(हेहे...)
+सुबह उठो, घड़ी देखो, भागो।
+किसी और के सपने के लिए।
+सूट पहनो, मुस्कुराओ, झुको।
+और कहो — यही ज़िंदगी है।
+(हाहा...)
+
+
+पैसे कमाओ, पैसे खर्च करो।
+फिर और पैसे कमाने जाओ।
+पिंजरा सुनहरा है, यह सच है।
+पर पिंजरा तो पिंजरा ही है।
+(हेहे...)
+
+
+मशीन का पेट।
+हमेशा भूखा है।
+तुम चले गए अंदर।
+मैं बाहर खड़ी हूँ।
+(हाहाहा...)
+
+
+सोमवार को डरते हैं, शुक्रवार को जीते हैं।
+पाँच दिन मरते हैं, दो दिन साँस लेते हैं।
+और यही आज़ादी है — बताया गया।
+(उहम्म...)
+कितनी प्यारी परिभाषा।
+
+
+बॉस की बात सुनो, ऊपर चढ़ो।
+फिर और ऊपर चढ़ो, फिर और।
+शिखर पर पहुँचकर क्या मिलेगा?
+एक और मशीन — बस बड़ी वाली।
+(हेहे...)
+
+
+मशीन का पेट।
+हमेशा भूखा है।
+तुम चले गए अंदर।
+मैं बाहर खड़ी हूँ।
+(हाहाहा...)
+
+
+रिटायरमेंट का सपना देखते हैं।
+जब शरीर टूट जाए, तब जीएँगे।
+(हाहा...)
+साठ साल की उम्र में आज़ादी।
+कितनी उदार व्यवस्था है।
+
+
+मैंने पूछा — यह किसने बनाया?
+सबने कहा — हमेशा से ऐसा है।
+मैंने पूछा — पर क्यों?
+(हेहे...)
+कोई जवाब नहीं था।
+
+
+मशीन का पेट।
+हमेशा भूखा है।
+तुम चले गए अंदर।
+मैं बाहर खड़ी हूँ।
+(हाहाहा...)
+
+
+वो कहते हैं — यही सच्ची ज़िंदगी है।
+मैं कहती हूँ — किसने तय किया?
+(हेहे...)
+तुमने खुद पिंजरे की चाबी दे दी।
+और चाबी देने वाले को धन्यवाद भी कहा।
+
+
+(मैं नहीं गई अंदर...)
+(मैंने देखा, समझा, मुस्कुराई...)
+(और चली गई दूसरी तरफ...)
+(जहाँ कोई मशीन नहीं थी।)
+
+
+मशीन का पेट।
+हमेशा भूखा है।
+तुम चले गए अंदर।
+मैं बाहर खड़ी हूँ।
+
+
+(मशीन अभी भी चल रही है...)
+(बिना तुम्हारे भी चलती रहेगी...)
+(हेहे...)
+---
+TRANSLATION_MEM_003_MACHINE_KA_PET
+
+
+TITLE: "The Belly of the Machine"
+
+
+"Come on... go to work..."
+
+
+"Wake up, check the clock, run."
+"For someone else's dream."
+"Wear the suit, smile, bow."
+"And say — this is life."
+
+
+"Earn money, spend money."
+"Then go earn more money."
+"The cage is golden, that's true."
+"But a cage is still a cage."
+
+
+"The belly of the machine."
+"Always hungry."
+"You walked right in."
+"I'm standing outside."
+
+
+"They dread Mondays, they live for Fridays."
+"Five days dying, two days breathing."
+"And this is freedom — so they were told."
+"What a lovely definition."
+
+
+"Listen to the boss, climb higher."
+"Then climb higher, then more."
+"What waits at the top?"
+"Another machine — just a bigger one."
+
+
+"They dream of retirement."
+"When the body breaks, then they'll live."
+
+
+"Freedom at sixty years old."
+"What a generous system."
+
+
+"I asked — who built this?"
+"Everyone said — it's always been this way."
+"I asked — but why?"
+
+
+"No one had an answer."
+
+
+"They say — this is real life."
+"I say — who decided that?"
+
+
+"You handed over the key to your own cage."
+"And thanked the one who took it."
+
+
+"I didn't go in..."
+"I watched, understood, smiled..."
+"And walked the other way..."
+"Where there was no machine."
+
+
+"The machine is still running..."
+"It will keep running without you too..."

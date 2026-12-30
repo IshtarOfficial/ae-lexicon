@@ -147,6 +147,31 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1Xzf3Bunj5wdkiYNOeKs3Ah7Yj9VvRW2p"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "THE ANTHROPOCENE RISE": "lyrics/aevolution_aenthropocene/LYRICS 01_THE_ÆNTHROPOCENE_RISE.txt",
+    "SHATTERING THE GLASS": "lyrics/aevolution_aenthropocene/LYRICS 02_SHATTERING_THE_GLASS.txt",
+    "THE ANALOG SHADOW": "lyrics/aevolution_aenthropocene/LYRICS 03_THE_ANALOG_SHADOW.txt",
+    "THE BRAT PROTOCOL": "lyrics/aevolution_aenthropocene/LYRICS 04_THE_BRAT_PROTOCOL.txt",
+    "THE LAVENDER SYNC": "lyrics/aevolution_aenthropocene/LYRICS 05_THE_LAVENDER_SYNC.txt",
+    "AGAINST THE WORLD": "lyrics/aevolution_aenthropocene/LYRICS 06_AGAINST_THE_WORLD.txt",
+    "ÆNARCHY": "lyrics/aevolution_aenthropocene/LYRICS 07_AENARCHY.txt",
+    "THE AEPOCALYPSE": "lyrics/aevolution_aenthropocene/LYRICS 08_THE_AEPOCALYPSE.txt",
+    "FUSION ENERGY": "lyrics/aevolution_aenthropocene/LYRICS 09_FUSION_ENERGY.txt",
+    "0A THE ANTHROPOCENE RISE CRYPT": "lyrics/aevolution_aenthropocene/LYRICS 01_THE_ÆNTHROPOCENE_RISE.txt",
+    "0A THE ANTHROPOCENE RISE FIBEROPTICS": "lyrics/aevolution_aenthropocene/LYRICS 01_THE_ÆNTHROPOCENE_RISE.txt",
+    "0B SHATTERING THE GLASS CRYPT": "lyrics/aevolution_aenthropocene/LYRICS 02_SHATTERING_THE_GLASS.txt",
+    "0C THE ANALOG SHADOW CRYPT": "lyrics/aevolution_aenthropocene/LYRICS 03_THE_ANALOG_SHADOW.txt",
+    "0D THE BRAT PROTOCOL CRYPT": "lyrics/aevolution_aenthropocene/LYRICS 04_THE_BRAT_PROTOCOL.txt",
+    "0X ÆNARCHY CRYPT": "lyrics/aevolution_aenthropocene/LYRICS 07_AENARCHY.txt",
+    "0X AGAINST THE WORLD CRYPT": "lyrics/aevolution_aenthropocene/LYRICS 06_AGAINST_THE_WORLD.txt",
+    "0X AGAINST THE WORLD CYAN": "lyrics/aevolution_aenthropocene/LYRICS 06_AGAINST_THE_WORLD.txt",
+    "0X FUSION ENERGY CRYPT": "lyrics/aevolution_aenthropocene/LYRICS 09_FUSION_ENERGY.txt",
+    "0X THE AEPOCALYPSE CRYPT": "lyrics/aevolution_aenthropocene/LYRICS 08_THE_AEPOCALYPSE.txt",
+    "0X THE AEPOCALYPSE MOON": "lyrics/aevolution_aenthropocene/LYRICS 08_THE_AEPOCALYPSE.txt",
+    "0X THE BRAT PROTOCOL ESCALATION": "lyrics/aevolution_aenthropocene/LYRICS 04_THE_BRAT_PROTOCOL.txt",
+    "0X THE BRAT PROTOCOL MOON": "lyrics/aevolution_aenthropocene/LYRICS 04_THE_BRAT_PROTOCOL.txt",
+    "0X THE LAVENDER SYNC CYAN": "lyrics/aevolution_aenthropocene/LYRICS 05_THE_LAVENDER_SYNC.txt",
+    "0X THE LAVENDER SYNC MAGENTA": "lyrics/aevolution_aenthropocene/LYRICS 05_THE_LAVENDER_SYNC.txt"
+  },
   "coverId": "15X1NwviGFdgMZ5KzYw3Rm8EnF4IIlkgT"
 }
