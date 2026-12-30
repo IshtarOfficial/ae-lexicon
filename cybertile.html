@@ -21,6 +21,67 @@
   </head>
   <body class="bg-[#030816] text-slate-100 antialiased selection:bg-cyan-400/30 selection:text-cyan-100">
     <div id="root"></div>
+    <!-- ÆVOVERSE lyrics weave: album JSONs map track title -> lyrics/<album>/<file>.txt
+         The compiled player already renders that string in its Lyrics panel;
+         this resolver swaps the path for the fetched .txt contents, on demand. -->
+    <script>
+      (function () {
+        'use strict';
+        var PATH_RE = /^lyrics\/[^\n]+\.txt$/;
+        var cache = new Map();      // path -> Promise<string>
+        var pending = new WeakMap(); // text node -> path it is loading
+
+        function fetchLyrics(path) {
+          if (!cache.has(path)) {
+            var url = path.split('/').map(encodeURIComponent).join('/');
+            var p = fetch(url).then(function (res) {
+              if (!res.ok) throw new Error('HTTP ' + res.status);
+              return res.text();
+            });
+            p.catch(function () { cache.delete(path); }); // allow retry
+            cache.set(path, p);
+          }
+          return cache.get(path);
+        }
+
+        function resolveNode(node) {
+          var path = node.nodeValue.trim();
+          if (!PATH_RE.test(path) || pending.get(node) === path) return;
+          pending.set(node, path);
+          node.nodeValue = 'Loading lyrics…';
+          fetchLyrics(path).then(function (text) {
+            if (pending.get(node) === path) node.nodeValue = text.trim();
+          }).catch(function () {
+            if (pending.get(node) === path) {
+              node.nodeValue = 'Lyrics file could not be loaded.\n(' + path + ')';
+            }
+          });
+        }
+
+        function scan(root) {
+          if (root.nodeType === Node.TEXT_NODE) { resolveNode(root); return; }
+          if (root.nodeType !== Node.ELEMENT_NODE) return;
+          var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+          var node;
+          while ((node = walker.nextNode())) resolveNode(node);
+        }
+
+        var observer = new MutationObserver(function (mutations) {
+          for (var i = 0; i < mutations.length; i++) {
+            var m = mutations[i];
+            if (m.type === 'characterData') resolveNode(m.target);
+            for (var j = 0; j < m.addedNodes.length; j++) scan(m.addedNodes[j]);
+          }
+        });
+
+        function start() {
+          scan(document.body);
+          observer.observe(document.body, { childList: true, subtree: true, characterData: true });
+        }
+        if (document.body) start();
+        else document.addEventListener('DOMContentLoaded', start);
+      })();
+    </script>
   </body>
 </html>
 
