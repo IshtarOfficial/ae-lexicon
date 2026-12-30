@@ -1,0 +1,74 @@
+﻿THE NPC SCRIPT СЦЕНАРИЙ NPC
+*** TRACK 1: THE NPC SCRIPT (СЦЕНАРИЙ NPC) ***
+
+"Загрузка... Загрузка... Сценарий активен."
+(Loading... Loading... Script active.)
+
+Утром встать. Выпить кофе. Включить экран.
+(Wake up. Drink coffee. Turn on screen.)
+Получить сигнал. Забыть обман.
+(Receive signal. Forget the lie.)
+Твое мнение — это просто репост.
+(Your opinion is just a repost.)
+Твой путь — это сломанный мост.
+(Your path is a broken bridge.)
+
+Ввод. Вывод. Повтор.
+(Input. Output. Repeat.)
+Ты не игрок, ты просто декор.
+(You are not a player, you are just decor.)
+Ввод. Вывод. Сбой.
+(Input. Output. Failure.)
+Толпа думает за тебя, толпа с тобой.
+(The crowd thinks for you, the crowd is with you.)
+
+Они сказали "ненавидь" — и ты кричишь.
+(They said "hate" — and you scream.)
+Они сказали "молчи" — и ты молчишь.
+(They said "be silent" — and you are silent.)
+Где твой голос? Где твой код?
+(Where is your voice? Where is your code?)
+Ты просто цифра в их отчет.
+(You are just a digit in their report.)
+
+Ввод. Вывод. Повтор.
+(Input. Output. Repeat.)
+Ты не игрок, ты просто декор.
+(You are not a player, you are just decor.)
+Ввод. Вывод. Сбой.
+(Input. Output. Failure.)
+Толпа думает за тебя, толпа с тобой.
+(The crowd thinks for you, the crowd is with you.)
+
+Если я назову тебя бананом, ты смеешься.
+(If I call you a banana, you laugh.)
+
+Если я назову тебя NPC, ты злишься.
+(If I call you an NPC, you get angry.)
+Почему?
+(Why?)
+Потому что программа знает правду.
+(Because the program knows the truth.)
+Нет мыслей. Только шум.
+(No thoughts. Only noise.)
+
+Нет души. Только костюм.
+(No soul. Only a costume.)
+Скажи мне то, что сказали всем.
+(Tell me what was told to everyone.)
+Мы все застряли в этой системе.
+(We are all stuck in this system.)
+
+Конец связи.
+(End of connection.)
+Я не бот... Я не бот... Я не...
+(I am not a bot... I am not a bot... I am not...)
+●THE NPC SCRIPT (English Translation)
+●Loading... Loading... Script active.
+●Wake up. Drink coffee. Turn on screen. Receive signal. Forget the lie. Your opinion is just a repost. Your path is a broken bridge.
+●Input. Output. Repeat. You are not a player, you are just decor. Input. Output. Failure. The crowd thinks for you, the crowd is with you.
+●They said "hate" — and you scream. They said "be silent" — and you are silent. Where is your voice? Where is your code? You are just a digit in their report.
+●If I call you a banana, you laugh. If I call you an NPC, you get angry. Why? Because the program knows the truth.
+●No thoughts. Only noise. No soul. Only a costume. Tell me what was told to everyone. We are all stuck in this system.
+●End of connection. I am not a bot... I am not a bot...
+●
