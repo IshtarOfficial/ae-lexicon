@@ -111,6 +111,19 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1HQTLufTupZTSnifruq2ZDyguNl4RezN5"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "LOW RES": "lyrics/aevolution_low_res/LYRICS LOW RES (Glitter Mocking Rap).txt",
+    "BUFFERING": "lyrics/aevolution_low_res/LYRICS BUFFERING (Diss Track).txt",
+    "LOW RES - CYAN": "lyrics/aevolution_low_res/LYRICS LOW RES (Glitter Mocking Rap).txt",
+    "DOOM SCROLL": "lyrics/aevolution_low_res/LYRICS DOOM SCROLL (Hypnotic Mumble).txt",
+    "GLASS & GRAVITY": "lyrics/aevolution_low_res/LYRICS Glass & Gravity.txt",
+    "GLASS & GRAVITY - MAGENTA": "lyrics/aevolution_low_res/LYRICS Glass & Gravity.txt",
+    "BIOLOGICAL TOKEN": "lyrics/aevolution_low_res/LYRICS - BIOLOGICAL TOKEN.txt",
+    "BIOLOGICAL TOKEN - V2": "lyrics/aevolution_low_res/LYRICS - BIOLOGICAL TOKEN.txt",
+    "SOURCE CODE - BLEEDIN PIXEL": "lyrics/aevolution_low_res/LYRICS SOURCE CODE.txt",
+    "SOURCE CODE - CYNIC CYAN": "lyrics/aevolution_low_res/LYRICS SOURCE CODE.txt",
+    "SOURCE CODE - GLITCHED": "lyrics/aevolution_low_res/LYRICS SOURCE CODE.txt",
+    "SOURCE CODE - MANIC MAGENTA": "lyrics/aevolution_low_res/LYRICS SOURCE CODE.txt"
+  },
   "coverId": "1IZB07xmg3mXxmHTAQwgpjKdZAqPLtenE"
 }

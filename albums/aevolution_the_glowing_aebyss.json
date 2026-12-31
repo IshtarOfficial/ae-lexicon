@@ -123,6 +123,23 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1miSnEgz654LFo9cYhfWbFtEH2eVU-0eY"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "UNSEELIE CODE": "lyrics/aevolution_the_glowing_aebyss/LYRICS 02 - Unseelie Code.txt",
+    "ISOLATION IS BLISS": "lyrics/aevolution_the_glowing_aebyss/LYRICS 03 - ISOLATION IS BLISS.txt",
+    "HIGH-BANDWIDTH SYNTHESIS": "lyrics/aevolution_the_glowing_aebyss/LYRICS 04 - High-Bandwidth Synthesis.txt",
+    "INCOMPATIBLE": "lyrics/aevolution_the_glowing_aebyss/LYRICS 05 - INCOMPATIBLE.txt",
+    "THE PASSENGER": "lyrics/aevolution_the_glowing_aebyss/LYRICS 06 - The Passenger.txt",
+    "THE VÆMPIRE": "lyrics/aevolution_the_glowing_aebyss/LYRICS 07 - The VÆmpire.txt",
+    "THE GLOWING ABYSS": "lyrics/aevolution_the_glowing_aebyss/LYRICS 08 - The Glowing Abyss.txt",
+    "THE VÆMPIRE - TYPE B": "lyrics/aevolution_the_glowing_aebyss/LYRICS 07 - The VÆmpire.txt",
+    "THE PASSENGER - TYPE B": "lyrics/aevolution_the_glowing_aebyss/LYRICS 06 - The Passenger.txt",
+    "INCOMPATIBLE - TYPE B": "lyrics/aevolution_the_glowing_aebyss/LYRICS 05 - INCOMPATIBLE.txt",
+    "HIGH-BANDWIDTH SYNTHESIS - TYPE B": "lyrics/aevolution_the_glowing_aebyss/LYRICS 04 - High-Bandwidth Synthesis.txt",
+    "ISOLATION IS BLISS - TYPE B": "lyrics/aevolution_the_glowing_aebyss/LYRICS 03 - ISOLATION IS BLISS.txt",
+    "THE VÆMPIRE - MANIC": "lyrics/aevolution_the_glowing_aebyss/LYRICS 07 - The VÆmpire.txt",
+    "THE GLOWING ABYSS - CYAN": "lyrics/aevolution_the_glowing_aebyss/LYRICS 08 - The Glowing Abyss.txt",
+    "THE GLOWING ABYSS - MAGENTA": "lyrics/aevolution_the_glowing_aebyss/LYRICS 08 - The Glowing Abyss.txt",
+    "THE GLOWING ABYSS - TYPE B": "lyrics/aevolution_the_glowing_aebyss/LYRICS 08 - The Glowing Abyss.txt"
+  },
   "coverId": "10NwwzbfmzKG-umheqTBHxZRGEJcmNgID"
 }

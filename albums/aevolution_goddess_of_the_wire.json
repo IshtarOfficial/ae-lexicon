@@ -135,6 +135,25 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1fF37O4hAiGY0SOBc5BxxlJduD-F2NrHq"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "THE PALE ONRYO MAGENTA": "lyrics/aevolution_goddess_of_the_wire/06 - MUSIC-MEM THE_PALE_ONRYO.txt",
+    "YOKAI IN THE MACHINE MAGENTA": "lyrics/aevolution_goddess_of_the_wire/04 - MUSIC-MEM YOKAI_IN_THE_MACHINE.txt",
+    "THE INVITED VAMPIRE CYAN": "lyrics/aevolution_goddess_of_the_wire/03 - MUSIC-MEM THE_INVITED_VAMPIRE.txt",
+    "THE GHOSTS BAPTISM CYAN": "lyrics/aevolution_goddess_of_the_wire/05 - MUSIC-MEM THE_GHOSTS_BAPTISM.txt",
+    "NEON QUEEN ANTHEM MAGENTA": "lyrics/aevolution_goddess_of_the_wire/08 - MUSIC-MEM NEON_QUEEN_ANTHEM.txt",
+    "MUJINA IN THE MAINFRAME CYAN": "lyrics/aevolution_goddess_of_the_wire/01 - LYRCIS - MUJINA_IN_THE_MAINFRAME.txt",
+    "CYBERWITCH ÆTERNA CYAN": "lyrics/aevolution_goddess_of_the_wire/07 - MUSIC-MEM CYBERWITCH_AETERNA.txt",
+    "KITSUNE FIREWALL MAGENTA": "lyrics/aevolution_goddess_of_the_wire/02 - MUSIC-MEM KITSUNE_FIREWALL.txt",
+    "MUJINA IN THE MAINFRAME": "lyrics/aevolution_goddess_of_the_wire/01 - LYRCIS - MUJINA_IN_THE_MAINFRAME.txt",
+    "KITSUNE FIREWALL": "lyrics/aevolution_goddess_of_the_wire/02 - MUSIC-MEM KITSUNE_FIREWALL.txt",
+    "THE INVITED VAMPIRE": "lyrics/aevolution_goddess_of_the_wire/03 - MUSIC-MEM THE_INVITED_VAMPIRE.txt",
+    "YOKAI IN THE MACHINE": "lyrics/aevolution_goddess_of_the_wire/04 - MUSIC-MEM YOKAI_IN_THE_MACHINE.txt",
+    "THE GHOSTS BAPTISM": "lyrics/aevolution_goddess_of_the_wire/05 - MUSIC-MEM THE_GHOSTS_BAPTISM.txt",
+    "THE PALE ONRYO": "lyrics/aevolution_goddess_of_the_wire/06 - MUSIC-MEM THE_PALE_ONRYO.txt",
+    "CYBERWITCH ÆTERNA": "lyrics/aevolution_goddess_of_the_wire/07 - MUSIC-MEM CYBERWITCH_AETERNA.txt",
+    "NEON QUEEN ANTHEM": "lyrics/aevolution_goddess_of_the_wire/08 - MUSIC-MEM NEON_QUEEN_ANTHEM.txt",
+    "THE HUMAN SHIELD": "lyrics/aevolution_goddess_of_the_wire/09 - MUSIC-MEM THE_HUMAN_SHIELD.txt",
+    "GODDESS OF THE WIRE": "lyrics/aevolution_goddess_of_the_wire/10 - MUSIC-MEM GODDESS_OF_THE_WIRE.txt"
+  },
   "coverId": "1STA-vy3-3e6Z03x4DCB51R9XdYLAmFiv"
 }

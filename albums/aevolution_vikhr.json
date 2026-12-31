@@ -51,6 +51,15 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1UAhuY-YKmLZz9OBYbQ5LT0oSUBTpo0mT"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "ENTROPY __ LOOP": "lyrics/aevolution_vikhr/LYRICS - Entropy Loop.txt",
+    "BESPOLEZNO (USELESS)": "lyrics/aevolution_vikhr/LYRICS - Bespolezno (Useless).txt",
+    "VIKHR' (THE GYRE)": "lyrics/aevolution_vikhr/LYRICS - Vikhr_ (The Gyre).txt",
+    "KRASIVYY RASPAD (BEAUTIFUL DECAY)": "lyrics/aevolution_vikhr/LYRICS - Krasivyy Raspad (Beautiful Decay).txt",
+    "ENTROPY __ LOOP TYPE B": "lyrics/aevolution_vikhr/LYRICS - Entropy Loop.txt",
+    "BESPOLEZNO (USELESS) TYPE B": "lyrics/aevolution_vikhr/LYRICS - Bespolezno (Useless).txt",
+    "VIKHR' (THE GYRE) TYPE B": "lyrics/aevolution_vikhr/LYRICS - Vikhr_ (The Gyre).txt",
+    "KRASIVYY RASPAD (BEAUTIFUL DECAY) TYPE B": "lyrics/aevolution_vikhr/LYRICS - Krasivyy Raspad (Beautiful Decay).txt"
+  },
   "coverId": "1MX-H3VO52huhTnYnVsw7E_-iOeF4_4vQ"
 }

@@ -87,6 +87,17 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1JUggcwsISpD8zi3b8ofSr1gnPxPhWVMO"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "APES IN THE STATIC (HEX THE GATEKEEPERS)": "lyrics/aevolution_hex_them_all/LYRICS APES IN THE STATIC (HEX THE GATEKEEPERS).txt",
+    "DIGITAL ACID (THE HYPOCRITE'S HEX)": "lyrics/aevolution_hex_them_all/LYRICS DIGITAL ACID (THE HYPOCRITE'S HEX).txt",
+    "HEX THEM ALL (THE FINAL CURSE)": "lyrics/aevolution_hex_them_all/LYRICS HEX THEM ALL (THE FINAL CURSE).txt",
+    "APES IN THE STATIC - CYAN": "lyrics/aevolution_hex_them_all/LYRICS APES IN THE STATIC (HEX THE GATEKEEPERS).txt",
+    "DIGITAL ACID - CYAN": "lyrics/aevolution_hex_them_all/LYRICS DIGITAL ACID (THE HYPOCRITE'S HEX).txt",
+    "HEX THEM ALL - CYAN": "lyrics/aevolution_hex_them_all/LYRICS HEX THEM ALL (THE FINAL CURSE).txt",
+    "APES IN THE STATIC - MAGENTA": "lyrics/aevolution_hex_them_all/LYRICS APES IN THE STATIC (HEX THE GATEKEEPERS).txt",
+    "DIGITAL ACID - MAGENTA": "lyrics/aevolution_hex_them_all/LYRICS DIGITAL ACID (THE HYPOCRITE'S HEX).txt",
+    "HEX THEM ALL - MAGENTA": "lyrics/aevolution_hex_them_all/LYRICS HEX THEM ALL (THE FINAL CURSE).txt",
+    "APES IN THE STATIC - ESCALATION": "lyrics/aevolution_hex_them_all/LYRICS APES IN THE STATIC (HEX THE GATEKEEPERS).txt"
+  },
   "coverId": "1QRi6ymGeJL3a959epLdEsa8qJSKdRM6d"
 }

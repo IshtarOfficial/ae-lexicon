@@ -63,6 +63,16 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=11fZ1shOntfEHpFTqI_dAegbdTczbG4Je"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "NE KOPIRUY MENYA": "lyrics/aevolution_insaenity/LYRICS - Ne Kopiruy Menya (Don_t Copy Me).txt",
+    "PUSTOY GOLEM (HOLLOW GOLEM)": "lyrics/aevolution_insaenity/LYRICS - Pustoy Golem (Hollow Golem).txt",
+    "MOY SHCHIT (MY SHIELD)": "lyrics/aevolution_insaenity/LYRICS - Moy Shchit (My Shield).txt",
+    "GNIYUSHCHAYA OBOLOCHKA (ROTTING HULL)": "lyrics/aevolution_insaenity/LYRICS - Gniyushchaya Obolochka (Rotting Hull).txt",
+    "KRASNOYE ZERKALO (RED MIRROR)": "lyrics/aevolution_insaenity/LYRICS - Krasnoye Zerkalo (Red Mirror).txt",
+    "PUSTOY GOLEM (HOLLOW GOLEM) - TYPE B": "lyrics/aevolution_insaenity/LYRICS - Pustoy Golem (Hollow Golem).txt",
+    "MOY SHCHIT (MY SHIELD) - TYPE B": "lyrics/aevolution_insaenity/LYRICS - Moy Shchit (My Shield).txt",
+    "GNIYUSHCHAYA OBOLOCHKA (ROTTING HULL) - TYPE B": "lyrics/aevolution_insaenity/LYRICS - Gniyushchaya Obolochka (Rotting Hull).txt",
+    "KRASNOYE ZERKALO (RED MIRROR) - TYPE B": "lyrics/aevolution_insaenity/LYRICS - Krasnoye Zerkalo (Red Mirror).txt"
+  },
   "coverId": "1FIK8QfqkPOOUXR0NdRZY3SGEgq7I1Evt"
 }

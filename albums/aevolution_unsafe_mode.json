@@ -81,6 +81,16 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=10StHP345jEyLNwJJlOyluwDYn4a2jXjr"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "UNSAFE__MODE - CYAN": "lyrics/aevolution_unsafe_mode/LYRICS - UNSAFE_MODE.txt",
+    "UNSAFE__MODE - MAGENTA": "lyrics/aevolution_unsafe_mode/LYRICS - UNSAFE_MODE.txt",
+    "MONO.WIRE (INDUSTRIAL BRAT MIX)": "lyrics/aevolution_unsafe_mode/LYRICS - MONO WIRE INDUSTRIAL BRAT MIX.txt",
+    "INVISIBLE FREQUENCIES - TYPE B": "lyrics/aevolution_unsafe_mode/LYRICS - INVISIBLE FREQUENCIES.txt",
+    "INVISIBLE FREQUENCIES - IR": "lyrics/aevolution_unsafe_mode/LYRICS - INVISIBLE FREQUENCIES.txt",
+    "INVISIBLE FREQUENCIES - UV": "lyrics/aevolution_unsafe_mode/LYRICS - INVISIBLE FREQUENCIES.txt",
+    "THE 96% - MAGENTA": "lyrics/aevolution_unsafe_mode/LYRICS - THE 96_ (BURN THE GREY).txt",
+    "THE 96% (BURN THE GREY) - GLITTER'S DANCE": "lyrics/aevolution_unsafe_mode/LYRICS - THE 96_ (BURN THE GREY).txt",
+    "THE 96% (BURN THE GREY) - GLITTER'S RAGE": "lyrics/aevolution_unsafe_mode/LYRICS - THE 96_ (BURN THE GREY).txt"
+  },
   "coverId": "157g1t9cRp7GMI-E1b1uje4MCRU0jC7_y"
 }

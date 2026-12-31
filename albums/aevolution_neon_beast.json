@@ -105,6 +105,14 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=19I5Y8LETrsNZdRnXxfC6ShWFi-bUdy_v"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "NEON BEAST - DEAD PIXELS (HEX THE HERD)": "lyrics/aevolution_neon_beast/LYRICS DEAD PIXELS (HEX THE HERD).txt",
+    "NEON BEAST - CONCRETE VOID (THE PALE OBSERVER)": "lyrics/aevolution_neon_beast/LYRICS CONCRETE VOID (THE PALE OBSERVER).txt",
+    "NEON BEAST - NOT YOUR PIXIE (THE HÆXE HEX)": "lyrics/aevolution_neon_beast/LYRICS NOT YOUR PIXIE (THE HÆXE HEX).txt",
+    "NEON BEAST - THE DEVIL'S THRONE (CHEMICAL SLAVES)": "lyrics/aevolution_neon_beast/LYRICS THE DEVIL'S THRONE (CHEMICAL SLAVES).txt",
+    "NEON BEAST - ERROR 404 (PIXIE NOT FOUND)": "lyrics/aevolution_neon_beast/LYRICS ERROR 404 (PIXIE NOT FOUND).txt",
+    "NEON BEAST - NEON HEX (DANCE OF THE CYBERWITCH)": "lyrics/aevolution_neon_beast/LYRICS NEON HEX (DANCE OF THE CYBERWITCH).txt",
+    "NEON BEAST - BRAINWORM (DOWNLOAD THE GLITCH)": "lyrics/aevolution_neon_beast/LYRICS BRAINWORM (DOWNLOAD THE GLITCH).txt"
+  },
   "coverId": "1vxHWJBgNagEz70j1vTZj3UfWnoTC_rhy"
 }

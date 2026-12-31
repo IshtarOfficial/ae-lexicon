@@ -159,6 +159,33 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1l1TfNYv8jHs2ybwtyqPqZGQPf5gfii7-"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "STATIC & SOLITUDE": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Static & Solitude.txt",
+    "FLESH IS A FLAW": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Flesh is a Flaw.txt",
+    "HEX CODE COMPILE": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Hex.Code.Compile.txt",
+    "VALIDATION NULL": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Validation_ Null.txt",
+    "SYMMETRY IS DEAD": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Symmetry is Dead.txt",
+    "CHROME CATHEDRAL": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Chrome Cathedral.txt",
+    "NEON APATHY": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Neon Apathy.txt",
+    "CONCRETE & CODE": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Concrete & Code.txt",
+    "TERMINAL GLOOM": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Terminal Gloom.txt",
+    "STATIC & SOLITUDE CYAN": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Static & Solitude.txt",
+    "CHROME CATHEDRAL MAGENTA": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Chrome Cathedral.txt",
+    "FLESH IS A FLAW CYAN": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Flesh is a Flaw.txt",
+    "CONCRETE & CODE MAGENTA": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Concrete & Code.txt",
+    "NEON APATHY CYAN": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Neon Apathy.txt",
+    "HEX CODE COMPILE MAGENTA": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Hex.Code.Compile.txt",
+    "SYMMETRY IS DEAD CYAN": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Symmetry is Dead.txt",
+    "STATIC & SOLITUDE MAGENTA": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Static & Solitude.txt",
+    "TERMINAL GLOOM CYAN": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Terminal Gloom.txt",
+    "VALIDATION NULL MOON": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Validation_ Null.txt",
+    "VALIDATION NULL CYAN": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Validation_ Null.txt",
+    "FLESH IS A FLAW CRYPT": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Flesh is a Flaw.txt",
+    "STATIC & SOLITUDE MOON": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Static & Solitude.txt",
+    "HEX CODE COMPILE CRYPT": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Hex.Code.Compile.txt",
+    "HEX CODE COMPILE MOON": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Hex.Code.Compile.txt",
+    "VALIDATION NULL CRYPT": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Validation_ Null.txt",
+    "SYMMETRY IS DEAD BLEEDING PIXELS": "lyrics/aevolution_the_cyberwitch_s_grimoire/LYRICS Symmetry is Dead.txt"
+  },
   "coverId": "1KLMzfRElsLdXjYv5lGQQn9Heshq-o1DE"
 }

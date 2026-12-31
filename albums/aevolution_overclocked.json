@@ -99,6 +99,20 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1AM2FMn19qD_zJP44672ehQrx5yjWBqYh"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "THE ELF TRAP - CLUB MIX": "lyrics/aevolution_overclocked/LYRICS - THE ELF TRAP.txt",
+    "THE ELF TRAP - TYPE B": "lyrics/aevolution_overclocked/LYRICS - THE ELF TRAP.txt",
+    "THE ELF TRAP - MAGENTA": "lyrics/aevolution_overclocked/LYRICS - THE ELF TRAP.txt",
+    "THE ELF TRAP - CYAN": "lyrics/aevolution_overclocked/LYRICS - THE ELF TRAP.txt",
+    "THE ELF TRAP DESYNC": "lyrics/aevolution_overclocked/LYRICS - THE ELF TRAP.txt",
+    "THE ELF TRAP OVERCLOCKED": "lyrics/aevolution_overclocked/LYRICS - THE ELF TRAP.txt",
+    "THE ELF TRAP OVERHEATED": "lyrics/aevolution_overclocked/LYRICS - THE ELF TRAP.txt",
+    "THE ELF TRAP SPEEDSYNC": "lyrics/aevolution_overclocked/LYRICS - THE ELF TRAP.txt",
+    "SAY MY NAME _ THE INTERROGATION": "lyrics/aevolution_overclocked/LYRICS - SAY MY NAME _ THE INTERROGATION.txt",
+    "OZONE STATIC (THE PRESENCE) - CYAN": "lyrics/aevolution_overclocked/LYRICS - OZONE STATIC (THE PRESENCE).txt",
+    "OZONE STATIC (THE PRESENCE) - MAGENTA": "lyrics/aevolution_overclocked/LYRICS - OZONE STATIC (THE PRESENCE).txt",
+    "REDSCREEN__PROTOCOL (THE WIPE) - ÆLF": "lyrics/aevolution_overclocked/LYRICS - REDSCREEN_PROTOCOL.txt",
+    "REDSCREEN__PROTOCOL (THE WIPE) - DÆMON": "lyrics/aevolution_overclocked/LYRICS - REDSCREEN_PROTOCOL.txt"
+  },
   "coverId": "1oA3bvCmb4atY2NQk1ANYxfytf-roq40P"
 }

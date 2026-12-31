@@ -81,6 +81,19 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1mBcSYkwV284kYkROhOvrR-yqOynFn6I5"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "THE STREAM EATER - ÆXPRESSION 2": "lyrics/aevolution_dotloadhexe_v2/LYRICS - THE STREAM EATER.txt",
+    "VALKYRIE __ UPLOAD - ÆXPRESSION 2": "lyrics/aevolution_dotloadhexe_v2/LYRICS - VALKYRIE _ UPLOAD.txt",
+    "IRMINSUL __ SCRIPT - ÆXPRESSION 2": "lyrics/aevolution_dotloadhexe_v2/LYRICS - IRMINSUL _ SCRIPT.txt",
+    "HEX __ OVERCLOCK - ÆXPRESSION 2": "lyrics/aevolution_dotloadhexe_v2/LYRICS - HEX _ OVERCLOCK.txt",
+    "BANSHEE __ BLUE_SCREEN - ÆXPRESSION 2": "lyrics/aevolution_dotloadhexe_v2/LYRICS - BANSHEE _ BLUE_SCREEN.txt",
+    "EULA __ BINDING - ÆXPRESSION 2": "lyrics/aevolution_dotloadhexe_v2/LYRICS - EULA _ BINDING.txt",
+    "SCAR __ PATCH (V.EIR) - ÆXPRESSION 2": "lyrics/aevolution_dotloadhexe_v2/LYRICS - SCAR _ PATCH.txt",
+    "I KISSED A PIXEL __ VOLTAGE - ÆXPRESSION 2": "lyrics/aevolution_dotloadhexe_v2/LYRICS - I KISSED A PIXEL _ VOLTAGE.txt",
+    "GLITCH __ BITCH (V.HBIC) - ÆXPRESSION 2": "lyrics/aevolution_dotloadhexe_v2/LYRICS - GLITCH _ BITCH.txt",
+    "GLITCH __ BITCH (V.HBIC) - ÆXPRESSION 3": "lyrics/aevolution_dotloadhexe_v2/LYRICS - GLITCH _ BITCH.txt",
+    "CYAN __ MAGENTA __ IDOL - ÆXPRESSION 2": "lyrics/aevolution_dotloadhexe_v2/LYRICS - CYAN _ MAGENTA _ IDOL.txt",
+    "FORMAT C_ __ REALITY - ÆXPRESSION 2": "lyrics/aevolution_dotloadhexe_v2/LYRICS - FORMAT C_ _ REALITY.txt"
+  },
   "coverId": "1vx4mShRTRQ4Ucrb07YMOjAzPAp3lxGyb"
 }

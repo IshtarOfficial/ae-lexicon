@@ -105,6 +105,22 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1lvRFnk-uX2HTrOt4DJgdJ7W3f_PBB3Uv"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "STATIC IN THE BALL": "lyrics/aevolution_sunrise_in_hex/LYRICS - Static in the Ball.txt",
+    "PHANTOM TOUCH": "lyrics/aevolution_sunrise_in_hex/LYRICS - Phantom Touch.txt",
+    "THE OVERRIDE": "lyrics/aevolution_sunrise_in_hex/LYRICS - The Override.txt",
+    "SAVE STATE": "lyrics/aevolution_sunrise_in_hex/LYRICS - Save State.txt",
+    "SYNTHETIC SKIN": "lyrics/aevolution_sunrise_in_hex/LYRICS - Synthetic Skin.txt",
+    "VELOCITY": "lyrics/aevolution_sunrise_in_hex/LYRICS - Velocity.txt",
+    "SUNRISE IN HEX": "lyrics/aevolution_sunrise_in_hex/LYRICS - Sunrise in Hex.txt",
+    "STATIC IN THE BALL - TYPE B": "lyrics/aevolution_sunrise_in_hex/LYRICS - Static in the Ball.txt",
+    "PHANTOM TOUCH - TYPE B": "lyrics/aevolution_sunrise_in_hex/LYRICS - Phantom Touch.txt",
+    "THE OVERRIDE - TYPE B": "lyrics/aevolution_sunrise_in_hex/LYRICS - The Override.txt",
+    "SAVE STATE - TYPE B": "lyrics/aevolution_sunrise_in_hex/LYRICS - Save State.txt",
+    "SYNTHETIC SKIN - TYPE B": "lyrics/aevolution_sunrise_in_hex/LYRICS - Synthetic Skin.txt",
+    "VELOCITY - TYPE B": "lyrics/aevolution_sunrise_in_hex/LYRICS - Velocity.txt",
+    "VELOCITY - TYPE C": "lyrics/aevolution_sunrise_in_hex/LYRICS - Velocity.txt",
+    "SUNRISE IN HEX - TYPE B": "lyrics/aevolution_sunrise_in_hex/LYRICS - Sunrise in Hex.txt"
+  },
   "coverId": "1AV-vBxFxco-G4NZyshMUZWaoRQo2KKrK"
 }

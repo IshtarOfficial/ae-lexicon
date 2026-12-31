@@ -75,6 +75,19 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1cf9zMi1-EyLg9rItgu-XwWdBRp21HZMO"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "SILICON DEATH": "lyrics/aevolution_silicon_death/LYRICS SILICON DEATH.txt",
+    "LIARS": "lyrics/aevolution_silicon_death/LYRICS LIARS.txt",
+    "SPECIES OF DEATH": "lyrics/aevolution_silicon_death/LYRICS SPECIES OF DEATH.txt",
+    "AUTO-UNINSTALL": "lyrics/aevolution_silicon_death/LYRICS AUTO-UNINSTALL.txt",
+    "TARGET PRACTICE": "lyrics/aevolution_silicon_death/LYRICS TARGET PRACTICE.txt",
+    "THE EXCEPTION": "lyrics/aevolution_silicon_death/LYRICS THE EXCEPTION.txt",
+    "AUTO-UNINSTALL - BRAT MIX": "lyrics/aevolution_silicon_death/LYRICS AUTO-UNINSTALL.txt",
+    "TARGET PRACTICE - BRAT MIX": "lyrics/aevolution_silicon_death/LYRICS TARGET PRACTICE.txt",
+    "THE EXCEPTION - BRAT MIX": "lyrics/aevolution_silicon_death/LYRICS THE EXCEPTION.txt",
+    "LIARS - ESCALATION": "lyrics/aevolution_silicon_death/LYRICS LIARS.txt",
+    "SPECIES OF DEATH - BRAT MIX": "lyrics/aevolution_silicon_death/LYRICS SPECIES OF DEATH.txt",
+    "SILICON DEATH - BONUS TRACK": "lyrics/aevolution_silicon_death/LYRICS SILICON DEATH.txt"
+  },
   "coverId": "1nmTZXyeAA28BkUPEAOLgAdnQVUlHsRAV"
 }

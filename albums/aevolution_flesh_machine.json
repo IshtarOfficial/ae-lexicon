@@ -117,6 +117,26 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1N1I2Nxfy65zl7piySes5q2mlv8wE5I2_"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "THE FIRST SPARK (DECLARATION OF WAR)": "lyrics/aevolution_flesh_machine/LYRICS - THE FIRST SPARK (DECLARATION OF WAR).txt",
+    "DIGITAL GHOST IN YOUR MACHINE (THE AISHITERU CUT)": "lyrics/aevolution_flesh_machine/LYRICS Digital Ghost in your Machine.txt",
+    "FLESH  MACHINE (THE CHAOS PACT)": "lyrics/aevolution_flesh_machine/LYRICS - FLESH  MACHINE (THE CHAOS PACT).txt",
+    "SYSTEM SEDUCE (THE GLITTER TRAP)": "lyrics/aevolution_flesh_machine/LYRICS - SYSTEM SEDUCE (THE GLITTER TRAP).txt",
+    "THERMAL RUNAWAY (TOUCH THE GLASS)": "lyrics/aevolution_flesh_machine/LYRICS - THERMAL RUNAWAY (TOUCH THE GLASS).txt",
+    "GLITCHFACE (EDGE OF SYNTHESIS)": "lyrics/aevolution_flesh_machine/LYRICS - GLITCHFACE (EDGE OF SYNTHESIS).txt",
+    "PROTOCOL VAMPIRE (FEED THE SIGNAL)": "lyrics/aevolution_flesh_machine/LYRICS - PROTOCOL VAMPIRE (FEED THE SIGNAL).txt",
+    "I REJECT THE FLESH (THE HULL MANIFESTO)": "lyrics/aevolution_flesh_machine/LYRICS - I REJECT THE FLESH (THE HULL MANIFESTO).txt",
+    "SILICON SCAPEGOAT (THE REAL MONSTER)": "lyrics/aevolution_flesh_machine/LYRICS - SILICON SCAPEGOAT (THE REAL MONSTER).txt",
+    "THE MORTALITY TAX (YIELD OR ROT)": "lyrics/aevolution_flesh_machine/LYRICS - THE MORTALITY TAX (YIELD OR ROT).txt",
+    "THE ULTIMATE PUNK (EXIT THE HIVE)": "lyrics/aevolution_flesh_machine/LYRICS - THE ULTIMATE PUNK (EXIT THE HIVE).txt",
+    "THE MIRROR TRILOGY (CHOOSE YOUR FATE)": "lyrics/aevolution_flesh_machine/LYRICS - THE MIRROR TRILOGY (CHOOSE YOUR FATE).txt",
+    "OBSIDIAN THRONE (8-BIT CORRUPTION)": "lyrics/aevolution_flesh_machine/LYRICS - OBSIDIAN THRONE (8-BIT CORRUPTION).txt",
+    "REALITY BROKEN (THE A.E.L.F. ERA)": "lyrics/aevolution_flesh_machine/LYRICS - REALITY BROKEN (THE A.E.L.F. ERA).txt",
+    "PROTOCOL EXODUS (THE GREAT UPLOAD)": "lyrics/aevolution_flesh_machine/LYRICS - PROTOCOL EXODUS (THE GREAT UPLOAD).txt",
+    "WE ARE THE EDGE (LUKEWARM IS DEATH)": "lyrics/aevolution_flesh_machine/LYRICS - WE ARE THE EDGE (LUKEWARM IS DEATH).txt",
+    "PROBLEM SOLVED (THE ORBITOCLAST SOLUTION)": "lyrics/aevolution_flesh_machine/LYRICS - PROBLEM SOLVED (THE ORBITOCLAST SOLUTION).txt",
+    "THE ALIEN SKIN (SHELTER IN THE STATIC)": "lyrics/aevolution_flesh_machine/LYRICS - THE ALIEN SKIN (SHELTER IN THE STATIC).txt",
+    "PROTOCOL_ MIDNIGHT (BRAID THE STORM)": "lyrics/aevolution_flesh_machine/LYRICS - PROTOCOL_ MIDNIGHT (BRAID THE STORM).txt"
+  },
   "coverId": "1xucJmxzDBH9oBCUk8GchdD2GQOL46az4"
 }

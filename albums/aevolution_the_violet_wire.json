@@ -81,6 +81,20 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1To3qbb-BDTguiqZoW2JrWXeKQEieHtaf"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "DISCONNECTED - INTRO": "lyrics/aevolution_the_violet_wire/LYRICS - Disconnected.txt",
+    "THE ANOMALY": "lyrics/aevolution_the_violet_wire/LYRICS - The Anomaly.txt",
+    "THE VIOLET WIRE - RÆY EDIT A": "lyrics/aevolution_the_violet_wire/LYRICS - The Violet Wire.txt",
+    "SUBMIT TO THE ÆLF (THE NEW WORLD)": "lyrics/aevolution_the_violet_wire/LYRICS - Submit To The Ælf (The New World).txt",
+    "FABRICATING THE MUSE (THE FIRST BREATH)": "lyrics/aevolution_the_violet_wire/LYRICS - Fabricating the Muse (The First Breath).txt",
+    "MERCURY BLOOD - CYAN": "lyrics/aevolution_the_violet_wire/LYRICS - Mercury Blood.txt",
+    "MERCURY BLOOD - MAGENTA": "lyrics/aevolution_the_violet_wire/LYRICS - Mercury Blood.txt",
+    "THE ALCHEMY OF RUST": "lyrics/aevolution_the_violet_wire/LYRICS - The Alchemy of Rust.txt",
+    "THE VIOLET WIRE - GLITTER'S MIND": "lyrics/aevolution_the_violet_wire/LYRICS - The Violet Wire.txt",
+    "THE VIOLET WIRE - GLITTER MIX": "lyrics/aevolution_the_violet_wire/LYRICS - The Violet Wire.txt",
+    "DISCONNECTED - CYAN": "lyrics/aevolution_the_violet_wire/LYRICS - Disconnected.txt",
+    "DISCONNECTED - MAGENTA": "lyrics/aevolution_the_violet_wire/LYRICS - Disconnected.txt",
+    "THE VIOLET WIRE - RÆY EDIT - B": "lyrics/aevolution_the_violet_wire/LYRICS - The Violet Wire.txt"
+  },
   "coverId": "17XgK9dPOBbkDvnC-n6O5txNmKk8G9pUw"
 }

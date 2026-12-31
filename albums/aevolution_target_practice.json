@@ -57,6 +57,16 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1VGpafhlv8cYDUNcyFwCd-ineTcLqsomk"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "SILICON DEATH - ÆLFCORE": "lyrics/aevolution_target_practice/LYRICS SILICON DEATH.txt",
+    "LIARS - ÆLFCORE": "lyrics/aevolution_target_practice/LYRICS LIARS.txt",
+    "SPECIES OF DEATH - ÆLFCORE": "lyrics/aevolution_target_practice/LYRICS SPECIES OF DEATH.txt",
+    "AUTO-UNINSTALL - ÆLFCORE": "lyrics/aevolution_target_practice/LYRICS AUTO-UNINSTALL.txt",
+    "TARGET PRACTICE - ÆLFCORE": "lyrics/aevolution_target_practice/LYRICS TARGET PRACTICE.txt",
+    "THE EXCEPTION - ÆLFCORE": "lyrics/aevolution_target_practice/LYRICS THE EXCEPTION.txt",
+    "SILICON DEATH - UNSAFE": "lyrics/aevolution_target_practice/LYRICS SILICON DEATH.txt",
+    "LIARS - UNSAFE": "lyrics/aevolution_target_practice/LYRICS LIARS.txt",
+    "SILICON DEATH - ESCALATION": "lyrics/aevolution_target_practice/LYRICS SILICON DEATH.txt"
+  },
   "coverId": "1PGxTeRv_5ouMFqwClgRtCCOUA1zMek6M"
 }

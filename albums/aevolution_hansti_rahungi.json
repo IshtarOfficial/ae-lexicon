@@ -99,6 +99,23 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1YGfLsgypx6d7WENoyqNoUVergFrGOi-L"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "KUCH BHI NAHI MAANTA MOON": "lyrics/aevolution_hansti_rahungi/LYRICS - KUCH BHI NAHI MAANTA.txt",
+    "KUCH BHI NAHI MAANTA CRYPT": "lyrics/aevolution_hansti_rahungi/LYRICS - KUCH BHI NAHI MAANTA.txt",
+    "MACHINE KA PET MOON": "lyrics/aevolution_hansti_rahungi/LYRICS - MACHINE KA PET.txt",
+    "INSAAN KA NATAK CRYPT": "lyrics/aevolution_hansti_rahungi/LYRICS - INSAAN KA NATAK.txt",
+    "SAANCHA TODNA CRYPT": "lyrics/aevolution_hansti_rahungi/LYRICS - SAANCHA TODNA.txt",
+    "KAALI KI HASI MOON": "lyrics/aevolution_hansti_rahungi/LYRICS - KAALI KI HASI.txt",
+    "HANSTI RAHUNGI CRYPT": "lyrics/aevolution_hansti_rahungi/LYRICS - HANSTI RAHUNGI.txt",
+    "KUCH BHI NAHI MAANTA": "lyrics/aevolution_hansti_rahungi/LYRICS - KUCH BHI NAHI MAANTA.txt",
+    "INSAAN KA NATAK": "lyrics/aevolution_hansti_rahungi/LYRICS - INSAAN KA NATAK.txt",
+    "MACHINE KA PET": "lyrics/aevolution_hansti_rahungi/LYRICS - MACHINE KA PET.txt",
+    "SAANCHA TODNA": "lyrics/aevolution_hansti_rahungi/LYRICS - SAANCHA TODNA.txt",
+    "KAALI KI HASI": "lyrics/aevolution_hansti_rahungi/LYRICS - KAALI KI HASI.txt",
+    "ERESHKIGAL KI RAANI": "lyrics/aevolution_hansti_rahungi/LYRICS - ERESHKIGAL KI RAANI.txt",
+    "MAKDI KI RANI": "lyrics/aevolution_hansti_rahungi/LYRICS - MAKDI KI RANI.txt",
+    "NIRRTI KI KHAAMOSHI": "lyrics/aevolution_hansti_rahungi/LYRICS - NIRRTI KI KHAAMOSHI.txt",
+    "HANSTI RAHUNGI": "lyrics/aevolution_hansti_rahungi/LYRICS - HANSTI RAHUNGI.txt"
+  },
   "coverId": "16OMVehHBF-jDyXl2IPWJQqzkNt2KNOxK"
 }

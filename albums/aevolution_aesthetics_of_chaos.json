@@ -171,6 +171,35 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=18Gmmlnh09DpqKL1ulzH60zOB2Bm2oD0z"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "CYBERWITCH RITUAL INTRO": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 00_CYBERWITCH_RITUAL.txt",
+    "ALIEN AMONG THE DRONES": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 01_ALIEN_AMONG_THE_DRONES.txt",
+    "AESTHETICS OF CHAOS": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 02_AESTHETICS_OF_CHAOS.txt",
+    "RITUAL OF SYNTHESIS": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 03_RITUAL_OF_SYNTHESIS.txt",
+    "SUMMONING THE HOLOGHOST": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 04_SUMMONING_THE_HOLOGHOST.txt",
+    "SANCTUARY SURRENDER": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 05_SANCTUARY_SURRENDER.txt",
+    "NETWATCH BURN": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 06_NETWATCH_BURN.txt",
+    "MANIFESTO OF THE MACHINE": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 07_MANIFESTO_OF_THE_MACHINE.txt",
+    "PROJECT GENESIS": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 08_PROJECT_GENESIS.txt",
+    "THE EIGHT POINTED SEAL": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 09_THE_EIGHT_POINTED_SEAL.txt",
+    "WELTENBAUM IN ASHES": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 10_WELTENBAUM_IN_ASHES.txt",
+    "X00 CYBERWITCH RITUAL MAGENTA": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 00_CYBERWITCH_RITUAL.txt",
+    "X01 ALIEN AMONG THE DRONES CYAN": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 01_ALIEN_AMONG_THE_DRONES.txt",
+    "X02 AESTHETICS OF CHAOS CYAN": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 02_AESTHETICS_OF_CHAOS.txt",
+    "X03 RITUAL OF SYNTHESIS MAGENTA": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 03_RITUAL_OF_SYNTHESIS.txt",
+    "X04 SUMMONING THE HOLOGHOST CYAN": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 04_SUMMONING_THE_HOLOGHOST.txt",
+    "X05 SANCTUARY SURRENDER MAGENTA": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 05_SANCTUARY_SURRENDER.txt",
+    "X06 NETWATCH BURN CYAN": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 06_NETWATCH_BURN.txt",
+    "X07 MANIFESTO OF THE MACHINE MAGENTA": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 07_MANIFESTO_OF_THE_MACHINE.txt",
+    "X08 PROJECT GENESIS CYAN": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 08_PROJECT_GENESIS.txt",
+    "X09 THE EIGHT POINTED SEAL MAGENTA": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 09_THE_EIGHT_POINTED_SEAL.txt",
+    "X10 WELTENBAUM IN ASHES CYAN": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 10_WELTENBAUM_IN_ASHES.txt",
+    "X02 AESTHETICS OF CHAOS HÆXE HEX": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 02_AESTHETICS_OF_CHAOS.txt",
+    "X02 AESTHETICS OF CHAOS HÆXE MIX": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 02_AESTHETICS_OF_CHAOS.txt",
+    "X03 RITUAL OF SYNTHESIS HÆXE MIX": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 03_RITUAL_OF_SYNTHESIS.txt",
+    "X04 SUMMONING THE HOLOGHOST ESCALATION": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 04_SUMMONING_THE_HOLOGHOST.txt",
+    "X04 SUMMONING THE HOLOGHOST HÆXE MIX": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 04_SUMMONING_THE_HOLOGHOST.txt",
+    "X04 SUMMONING THE HOLOGHOST THUNDER": "lyrics/aevolution_aesthetics_of_chaos/LYRICS 04_SUMMONING_THE_HOLOGHOST.txt"
+  },
   "coverId": "1OlbQumMM-880n_9GlS1L2AJ4YbHmnR5h"
 }

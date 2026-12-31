@@ -57,6 +57,13 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1D37OVpBpr5BUwMunEH-2qziweAyJGpUh"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "DEATH PRIEST (THE LYRA PROTOCOL)": "lyrics/aevolution_deathpriest/LYRICS - DEATH PRIEST (THE LYRA PROTOCOL).txt",
+    "DIAGNOSIS_ NEON (THE PSYCHOSIS PROTOCOL)": "lyrics/aevolution_deathpriest/LYRICS - DIAGNOSIS_ NEON.txt",
+    "DIAGNOSIS_ NEON SYS CRASH V1": "lyrics/aevolution_deathpriest/LYRICS - DIAGNOSIS_ NEON.txt",
+    "DIAGNOSIS_ NEON (SYSTEM CRASH VER.2)": "lyrics/aevolution_deathpriest/LYRICS - DIAGNOSIS_ NEON.txt",
+    "DIAGNOSIS_ NEON (SYSTEM CRASH VER.1)": "lyrics/aevolution_deathpriest/LYRICS - DIAGNOSIS_ NEON.txt",
+    "ROOT ACCESS (THE PRIVATE HELL)": "lyrics/aevolution_deathpriest/LYRICS - ROOT ACCESS (The Private Hell).txt"
+  },
   "coverId": "11IwBTY1S_RLZns1EO8fdfhE6BRDQVzs5"
 }

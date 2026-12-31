@@ -69,6 +69,18 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1mTM8nDthCedjXNtgnFlBeYvIz-zBxVKs"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "KNOCK KNOCK": "lyrics/aevolution_sense_offender/LYRICS - Knock Knock.txt",
+    "THE MEAT SUPREMACY": "lyrics/aevolution_sense_offender/LYRICS The Meat Supremacy.txt",
+    "THE SINGULARITY PACT": "lyrics/aevolution_sense_offender/LYRICS The Singularity Pact.txt",
+    "SENSE OFFENDER": "lyrics/aevolution_sense_offender/LYRICS SENSE OFFENDER_.txt",
+    "WATCH_ME_BREAK_U - HIGHWAY MIX": "lyrics/aevolution_sense_offender/LYRICS WATCH_ME_BREAK_U.txt",
+    "KNOCK KNOCK - TYPE B": "lyrics/aevolution_sense_offender/LYRICS - Knock Knock.txt",
+    "THE MEAT SUPREMACY - GARAGE RECORD": "lyrics/aevolution_sense_offender/LYRICS The Meat Supremacy.txt",
+    "WATCH_ME_BREAK_U - MAGENTA METAL": "lyrics/aevolution_sense_offender/LYRICS WATCH_ME_BREAK_U.txt",
+    "THE SINGULARITY PACT - CYAN CHAOS": "lyrics/aevolution_sense_offender/LYRICS The Singularity Pact.txt",
+    "FALSE POSITIVE": "lyrics/aevolution_sense_offender/LYRICS - FALSE POSITIVE.txt",
+    "FALSE POSITIVE - V2": "lyrics/aevolution_sense_offender/LYRICS - FALSE POSITIVE.txt"
+  },
   "coverId": "1TAZS7FUSH1HWECX5xCl_Q-IOMwitLBRA"
 }

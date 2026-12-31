@@ -123,6 +123,25 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1EMPiP6eFRALFQHrChH99_yZEL_7Qc8NH"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "FATAL EXCEPTION INTRO": "lyrics/aevolution_mnemonic_daemons/LYRICS - FATAL EXCEPTION.txt",
+    "FATAL EXCEPTION (KERNEL PANIC MIX)": "lyrics/aevolution_mnemonic_daemons/LYRICS - FATAL EXCEPTION.txt",
+    "FATAL EXCEPTION (KERNEL PANIC MIX) - CYAN": "lyrics/aevolution_mnemonic_daemons/LYRICS - FATAL EXCEPTION.txt",
+    "DÆMON OBSESS": "lyrics/aevolution_mnemonic_daemons/LYRICS - DÆMON OBSESS.txt",
+    "DÆMON OBSESS - TYPE B": "lyrics/aevolution_mnemonic_daemons/LYRICS - DÆMON OBSESS.txt",
+    "MONO.WIRE": "lyrics/aevolution_mnemonic_daemons/LYRICS - MONO WIRE.txt",
+    "MONO.WIRE TYPE B": "lyrics/aevolution_mnemonic_daemons/LYRICS - MONO WIRE.txt",
+    "THE OBSIDIAN RAIDER": "lyrics/aevolution_mnemonic_daemons/LYRICS - THE OBSIDIAN RAIDER.txt",
+    "MNEMONIC__MANIC": "lyrics/aevolution_mnemonic_daemons/LYRICS - MNEMONIC_MANIC.txt",
+    "MNEMONIC__MANIC - TYPE B": "lyrics/aevolution_mnemonic_daemons/LYRICS - MNEMONIC_MANIC.txt",
+    "THE OVERRIDE ZERO DAY": "lyrics/aevolution_mnemonic_daemons/LYRICS - The Override.txt",
+    "THE OVERRIDE - CYAN": "lyrics/aevolution_mnemonic_daemons/LYRICS - The Override.txt",
+    "THE OVERRIDE - MAGENTA": "lyrics/aevolution_mnemonic_daemons/LYRICS - The Override.txt",
+    "BEIGE.NOISE __ RED.SIGNAL": "lyrics/aevolution_mnemonic_daemons/LYRICS - BEIGE NOISE.txt",
+    "BEIGE.NOISE __ RED.SIGNAL - TYPE B": "lyrics/aevolution_mnemonic_daemons/LYRICS - BEIGE NOISE.txt",
+    "FATAL EXCEPTION (THE ALIEN_PANIC MIX) - MAGENTA": "lyrics/aevolution_mnemonic_daemons/LYRICS - FATAL EXCEPTION.txt",
+    "FATAL EXCEPTION (THE ALIEN_PANIC MIX)": "lyrics/aevolution_mnemonic_daemons/LYRICS - FATAL EXCEPTION.txt",
+    "FATAL EXCEPTION OUTRO": "lyrics/aevolution_mnemonic_daemons/LYRICS - FATAL EXCEPTION.txt"
+  },
   "coverId": "1ONQJqftRafvgQ1enJNDhbvatWZFJqir2"
 }

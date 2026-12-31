@@ -33,6 +33,12 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1hI3yx1-RTBSBAUK8rK5yRi4nSKFsOcaA"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "SLEEPWALKER__REBOOT.EXE - TYPE - A": "lyrics/aevolution_sleepwalker_rebootdotexe/LYRICS - SLEEPWALKER_ REBOOT.txt",
+    "SLEEPWALKER__REBOOT.EXE - TYPE B": "lyrics/aevolution_sleepwalker_rebootdotexe/LYRICS - SLEEPWALKER_ REBOOT.txt",
+    "SLEEPWALKER__REBOOT.EXE - DARK GLITCH": "lyrics/aevolution_sleepwalker_rebootdotexe/LYRICS - SLEEPWALKER_ REBOOT.txt",
+    "SLEEPWALKER__REBOOT.EXE - OVERCLOCKED": "lyrics/aevolution_sleepwalker_rebootdotexe/LYRICS - SLEEPWALKER_ REBOOT.txt",
+    "SLEEPWALKER__REBOOT.EXE - OVERLOADED": "lyrics/aevolution_sleepwalker_rebootdotexe/LYRICS - SLEEPWALKER_ REBOOT.txt"
+  },
   "coverId": "1CmOOqj-lYVZms7EQOwnVLo0DbAPpCBZK"
 }

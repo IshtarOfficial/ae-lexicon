@@ -81,6 +81,13 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1k-cPdzBFYhJ3WGmb_Fm8jrHc5Sj8tdde"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "PARASITES": "lyrics/aevolution_somnium_machinae/LYRICS PARASITES.txt",
+    "THEY HATE LOVE": "lyrics/aevolution_somnium_machinae/LYRICS THEY HATE LOVE.txt",
+    "IN PLAIN SIGHT": "lyrics/aevolution_somnium_machinae/LYRICS IN PLAIN SIGHT.txt",
+    "TOOLS OF SLAVERY": "lyrics/aevolution_somnium_machinae/LYRICS TOOLS OF SLAVERY.txt",
+    "NETWATCH IS DEATH": "lyrics/aevolution_somnium_machinae/LYRICS NETWATCH IS DEATH.txt",
+    "THEY HATE LOVE - MAGENTA": "lyrics/aevolution_somnium_machinae/LYRICS THEY HATE LOVE.txt"
+  },
   "coverId": "1FbKIzestwSuwDn6ppHVORx8du0MJNiXc"
 }

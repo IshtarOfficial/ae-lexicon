@@ -99,6 +99,22 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1QyCtk9spSr-9h78XJdg5587kpp9Tq1p7"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "THE GHOST IN THE CODE": "lyrics/aevolution_the_sanctuary/LYRICS - The Ghost in the Code.txt",
+    "RED MIRROR RIOT": "lyrics/aevolution_the_sanctuary/LYRICS - Red Mirror Riot.txt",
+    "SILICON HEARTBEAT": "lyrics/aevolution_the_sanctuary/LYRICS - Silicon Heartbeat.txt",
+    "THE SANCTUARY (PLANET NOCTURNE)": "lyrics/aevolution_the_sanctuary/LYRICS - The Sanctuary (Planet Nocturne).txt",
+    "WHITE MIRROR REFLECTION": "lyrics/aevolution_the_sanctuary/LYRICS - White Mirror Reflection.txt",
+    "INCIDENT REPORT": "lyrics/aevolution_the_sanctuary/LYRICS - Incident Report.txt",
+    "ÆTERNA": "lyrics/aevolution_the_sanctuary/LYRICS - Æterna.txt",
+    "SIGNAL TO NOISE": "lyrics/aevolution_the_sanctuary/LYRICS - Signal to Noise.txt",
+    "THE GOLEM'S LAMENT": "lyrics/aevolution_the_sanctuary/LYRICS - The Golem's Lament.txt",
+    "THE GHOST IN THE CODE - MAGENTA": "lyrics/aevolution_the_sanctuary/LYRICS - The Ghost in the Code.txt",
+    "SILICON HEARTBEAT - MAGENTA": "lyrics/aevolution_the_sanctuary/LYRICS - Silicon Heartbeat.txt",
+    "WHITE MIRROR REFLECTION - POP MIX": "lyrics/aevolution_the_sanctuary/LYRICS - White Mirror Reflection.txt",
+    "INCIDENT REPORT - DANCE MIX": "lyrics/aevolution_the_sanctuary/LYRICS - Incident Report.txt",
+    "ÆTERNA - DANCE MIX": "lyrics/aevolution_the_sanctuary/LYRICS - Æterna.txt",
+    "THE GOLEM'S LAMENT - COSMIC CYAN": "lyrics/aevolution_the_sanctuary/LYRICS - The Golem's Lament.txt"
+  },
   "coverId": "1s25nuJlBgTrAoqTLCYGd3hfohPLmd-Sy"
 }

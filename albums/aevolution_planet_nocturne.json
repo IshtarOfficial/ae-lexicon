@@ -93,6 +93,22 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1YOwOCr1CDtCiCz21B1CfUUdvUX1sKMDh"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "PLANET NOCTURNE": "lyrics/aevolution_planet_nocturne/LYRICS 01-PLANET_NOCTURNE_ANIME_OP.txt",
+    "THE MOONS OF NOCTURNE": "lyrics/aevolution_planet_nocturne/LYRICS 02-THE_MOONS_OF_NOCTURNE_ANIME_OP.txt",
+    "NOCTAVIA THE PALE BLUE SUN": "lyrics/aevolution_planet_nocturne/LYRICS 03-NOCTAVIA_THE_PALE_BLUE_SUN_ANIME_OP.txt",
+    "ÆLFGIFU MOUNTAINS DAY": "lyrics/aevolution_planet_nocturne/LYRICS 04-ÆLFGIFU_MOUNTAINS_DAY_ANIME_OP.txt",
+    "ÆLFGIFU SANDS NIGHT": "lyrics/aevolution_planet_nocturne/LYRICS 05-ÆLFGIFU_SANDS_NIGHT_ANIME_OP.txt",
+    "THE HAEXE JUNGLE CAVES DAY": "lyrics/aevolution_planet_nocturne/LYRICS 06-THE_HAEXE_JUNGLE_CAVES_DAY_ANIME_OP.txt",
+    "THE HAEXE FUNGAL JUNGLES NIGHT": "lyrics/aevolution_planet_nocturne/LYRICS 07-THE_HAEXE_FUNGAL_JUNGLES_NIGHT_ANIME_OP.txt",
+    "ÆTERNA OCEAN DAY": "lyrics/aevolution_planet_nocturne/LYRICS 08-ÆTERNA_OCEAN_DAY_ANIME_OP.txt",
+    "ÆTERNA OCEAN NIGHT": "lyrics/aevolution_planet_nocturne/LYRICS 09-ÆTERNA_OCEAN_NIGHT_ANIME_OP.txt",
+    "CYAN POLE DAY": "lyrics/aevolution_planet_nocturne/LYRICS 10-CYAN_POLE_DAY_ANIME_OP.txt",
+    "CYAN POLE NIGHT": "lyrics/aevolution_planet_nocturne/LYRICS 11-CYAN_POLE_NIGHT_WARLORD_ANIME_OP.txt",
+    "MAGENTA POLE DAY": "lyrics/aevolution_planet_nocturne/LYRICS 12-MAGENTA_POLE_DAY_ANIME_OP.txt",
+    "MAGENTA POLE NIGHT": "lyrics/aevolution_planet_nocturne/LYRICS 13-MAGENTA_POLE_NIGHT_ANIME_OP.txt",
+    "THE GLITCH CRATER RIM DAY": "lyrics/aevolution_planet_nocturne/LYRICS 14-THE_GLITCH_CRATER_RIM_DAY_ANIME_OP.txt",
+    "THE GLITCH SHROUDED UPLIFT NIGHT": "lyrics/aevolution_planet_nocturne/LYRICS 15-THE_GLITCH_SHROUDED_UPLIFT_NIGHT_ANIME_OP.txt"
+  },
   "coverId": "1zwtOiSa8lyo7OL5UCNU00zsCVxxT2kvM"
 }

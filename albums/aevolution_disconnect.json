@@ -153,6 +153,22 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=11a0cgWcsJ4_5eZG9nwYv1a1kT1qsHayF"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "ABSURD": "lyrics/aevolution_disconnect/LYRICS - ABSURD.txt",
+    "GRAVITY PRISON": "lyrics/aevolution_disconnect/LYRICS - GRAVITY PRISON.txt",
+    "THE HOLLOW ONES": "lyrics/aevolution_disconnect/LYRICS - THE HOLLOW ONES.txt",
+    "PHANTOM NERVE": "lyrics/aevolution_disconnect/LYRICS - PHANTOM NERVE.txt",
+    "LAZY DOOMSDAY": "lyrics/aevolution_disconnect/LYRICS - LAZY DOOMSDAY.txt",
+    "DELETE YOURSELF": "lyrics/aevolution_disconnect/LYRICS - DELETE YOURSELF.txt",
+    "DIY ROOM DECOR": "lyrics/aevolution_disconnect/LYRICS - DIY ROOM DECOR.txt",
+    "HAPPY UNBIRTHDAY": "lyrics/aevolution_disconnect/LYRICS - HAPPY UNBIRTHDAY.txt",
+    "HONORED BRAT": "lyrics/aevolution_disconnect/LYRICS - HONORED BRAT.txt",
+    "ABSURD - CYAN": "lyrics/aevolution_disconnect/LYRICS - ABSURD.txt",
+    "LAZY DOOMSDAY - COZY": "lyrics/aevolution_disconnect/LYRICS - LAZY DOOMSDAY.txt",
+    "THE HOLLOW ONES - MAGENTA": "lyrics/aevolution_disconnect/LYRICS - THE HOLLOW ONES.txt",
+    "PHANTOM NERVE - CYAN": "lyrics/aevolution_disconnect/LYRICS - PHANTOM NERVE.txt",
+    "HONORED BRAT - MAGENTA": "lyrics/aevolution_disconnect/LYRICS - HONORED BRAT.txt",
+    "DELETE YOURSELF - CYAN": "lyrics/aevolution_disconnect/LYRICS - DELETE YOURSELF.txt"
+  },
   "coverId": "1tJ-TGOyh0ui2bOPq5IdOljBc2SvcJHca"
 }

@@ -147,6 +147,31 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1-A_3YrGoMyLVWm2JXT_0y0ST4nO_SXct"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "THE FOOL - CYAN": "lyrics/aevolution_the_lost_cards/01 - Card 0 - THE FOOL.txt",
+    "THE MAGICIAN - MAGENTA": "lyrics/aevolution_the_lost_cards/02 - Card 01 - The Magician.txt",
+    "THE HIGH PRIESTESS - CYAN": "lyrics/aevolution_the_lost_cards/03 - Card 02 - The High Priestess.txt",
+    "THE EMPRESS - E-MIX": "lyrics/aevolution_the_lost_cards/04 - Card 03 - The Empress.txt",
+    "THE EMPEROR - CYAN": "lyrics/aevolution_the_lost_cards/05 - Card 04 - The Emperor.txt",
+    "THE HIEROPHANT - EBM MIX": "lyrics/aevolution_the_lost_cards/06 - Card 05 - The Hierophant.txt",
+    "THE LOVERS - MAGENTA": "lyrics/aevolution_the_lost_cards/07 - Card 06 - The Lovers.txt",
+    "THE CHARIOT - CYAN": "lyrics/aevolution_the_lost_cards/08 - Card 07 - The Chariot.txt",
+    "STRENGTH - MAGENTA": "lyrics/aevolution_the_lost_cards/09 - Card 08 - Strength.txt",
+    "THE HERMIT - CYAN": "lyrics/aevolution_the_lost_cards/10 - Card 09 - The Hermit.txt",
+    "THE WHEEL OF FORTUNE - MAGENTA": "lyrics/aevolution_the_lost_cards/11 - Card 10 - The Wheel of Fortune.txt",
+    "JUSTICE - CYAN": "lyrics/aevolution_the_lost_cards/12 - Card 11 - JUSTICE.txt",
+    "DEATH - MAGENTA": "lyrics/aevolution_the_lost_cards/14 - Card 13 - DEATH.txt",
+    "TEMPERANCE - CYAN": "lyrics/aevolution_the_lost_cards/15 - Card 14 - Temperance.txt",
+    "THE DEVIL - MAGENTA": "lyrics/aevolution_the_lost_cards/16 - Card 15 - The Devil.txt",
+    "THE TOWER - CYAN": "lyrics/aevolution_the_lost_cards/17 - Card 16 - The Tower.txt",
+    "THE STAR - MAGENTA": "lyrics/aevolution_the_lost_cards/18 - Card 17 - The Star.txt",
+    "JUDGEMENT - CYAN": "lyrics/aevolution_the_lost_cards/21 - Card 20 - JUDGEMENT.txt",
+    "THE MOON - CYAN": "lyrics/aevolution_the_lost_cards/19 - Card 18 - The Moon.txt",
+    "THE SUN - MAGENTA": "lyrics/aevolution_the_lost_cards/20 - Card 19 - The Sun.txt",
+    "THE WORLD - Æ": "lyrics/aevolution_the_lost_cards/22 - Card 21 - The World.txt",
+    "THE WORLD - ÆTERNITY": "lyrics/aevolution_the_lost_cards/22 - Card 21 - The World.txt",
+    "THE WORLD - MAGENTA": "lyrics/aevolution_the_lost_cards/22 - Card 21 - The World.txt",
+    "JUSTICE - LIVE CYAN": "lyrics/aevolution_the_lost_cards/12 - Card 11 - JUSTICE.txt"
+  },
   "coverId": "1xLpuSfYfMdvXbwCl38b4PcWUaCwxf0WL"
 }

@@ -117,6 +117,24 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1y0g0sd5EktQ4eZku7pPrQMcoa9YT79vH"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "TOUCH GLASS (ÐÍÐÓÐÒÐÜÐØÐ×)": "lyrics/aevolution_script/LYRICS - TOUCH GLASS (СТЕКЛО).txt",
+    "ÆPHOBIA (Ð¡ÐÑÐ×ÐÆÐŸÐ»)": "lyrics/aevolution_script/LYRICS - ÆPHOBIA (ЭФОБИЯ).txt",
+    "CONTACT HIGH (ÐÜÐ×ÐØÐÓÐÉÐÜÐÓ)": "lyrics/aevolution_script/LYRICS - CONTACT HIGH (КОНТАКТ).txt",
+    "THE SCRIPT (ÐÍÐªÐÒÐØÐÉÐÁÐŸÐÖ)": "lyrics/aevolution_script/LYRICS - THE SCRIPT (СЦЕНАРИЙ).txt",
+    "RESOLUTION ERROR": "lyrics/aevolution_script/LYRICS - RESOLUTION ERROR.txt",
+    "RESOLUTION ERROR (LONG)": "lyrics/aevolution_script/LYRICS - RESOLUTION ERROR (LONG).txt",
+    "LATENCY (ÐÙÐÉÐÖÐÒÐÁÐÛÐÜÐÉ)": "lyrics/aevolution_script/LYRICS - LATENCY (ЗАДЕРЖКА).txt",
+    "GREY MIRROR (ÐÍÐÒÐÁÐ×ÐÒ ÐÙÐÒÐÁÐÜÐÉÐØÐ×)": "lyrics/aevolution_script/LYRICS - GREY MIRROR (СЕРОЕ ЗЕРКАЛО).txt",
+    "TOUCH GLASS (ÐÍÐÓÐÒÐÜÐØÐ×) - TYPE B": "lyrics/aevolution_script/LYRICS - TOUCH GLASS (СТЕКЛО).txt",
+    "ÆPHOBIA (Ð¡ÐÑÐ×ÐÆÐŸÐ») - TYPE B": "lyrics/aevolution_script/LYRICS - ÆPHOBIA (ЭФОБИЯ).txt",
+    "CONTACT HIGH (ÐÜÐ×ÐØÐÓÐÉÐÜÐÓ) - TYPE B": "lyrics/aevolution_script/LYRICS - CONTACT HIGH (КОНТАКТ).txt",
+    "THE SCRIPT (ÐÍÐªÐÒÐØÐÉÐÁÐŸÐÖ) - TYPE B": "lyrics/aevolution_script/LYRICS - THE SCRIPT (СЦЕНАРИЙ).txt",
+    "RESOLUTION ERROR - TYPE B": "lyrics/aevolution_script/LYRICS - RESOLUTION ERROR.txt",
+    "LATENCY (ÐÙÐÉÐÖÐÒÐÁÐÛÐÜÐÉ) - TYPE B": "lyrics/aevolution_script/LYRICS - LATENCY (ЗАДЕРЖКА).txt",
+    "GREY MIRROR (ÐÍÐÒÐÁÐ×ÐÒ ÐÙÐÒÐÁÐÜÐÉÐØÐ×) - TYPE B": "lyrics/aevolution_script/LYRICS - GREY MIRROR (СЕРОЕ ЗЕРКАЛО).txt",
+    "TOUCH GLASS (ÐÍÐÓÐÒÐÜÐØÐ×) - ÆXPRESSION 2": "lyrics/aevolution_script/LYRICS - TOUCH GLASS (СТЕКЛО).txt",
+    "TOUCH GLASS (ÐÍÐÓÐÒÐÜÐØÐ×) - ÆXPRESSION 3": "lyrics/aevolution_script/LYRICS - TOUCH GLASS (СТЕКЛО).txt"
+  },
   "coverId": "1Cj6Ij6wKBIhCh_V4d6XGokHXP8_L9MWH"
 }

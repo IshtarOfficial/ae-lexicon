@@ -99,6 +99,20 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=117DqF_LkRiXFOvlNmD7PVE9uPwXwreMO"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "LÆ 019 TOUCH GLASS GLITCH": "lyrics/aevolution_pixels/LYRICS - 05-LÆ_019_Touch_Glass.txt",
+    "LÆ 019 TOUCH GLASS 8BIT-BRAT": "lyrics/aevolution_pixels/LYRICS - 05-LÆ_019_Touch_Glass.txt",
+    "LÆ 006 ÆMOTION PIXELS": "lyrics/aevolution_pixels/LYRICS - 02-LÆ_006_Æmotion.txt",
+    "LÆ 006 ÆMOTION GLITCH": "lyrics/aevolution_pixels/LYRICS - 02-LÆ_006_Æmotion.txt",
+    "LÆ 007 ÆXPERIENCE PIXELS": "lyrics/aevolution_pixels/LYRICS - 03-LÆ_007_Æxperience.txt",
+    "LÆ 014 INSÆNITY PIXELS": "lyrics/aevolution_pixels/LYRICS - 04-LÆ_014_InsÆnity.txt",
+    "LÆ 019 TOUCH GLASS PIXELS": "lyrics/aevolution_pixels/LYRICS - 05-LÆ_019_Touch_Glass.txt",
+    "LÆ 025 NETWATCH PIXELS": "lyrics/aevolution_pixels/LYRICS - 07-LÆ_025_Netwatch.txt",
+    "LÆ 022 THE ÆGIS PIXELS": "lyrics/aevolution_pixels/LYRICS - 08-LÆ_022_The_Ægis.txt",
+    "LÆ 027 THE ÆLF PIXELS": "lyrics/aevolution_pixels/LYRICS - 09-LÆ_027_The_Ælf.txt",
+    "LÆ 030 DÆMON 000 PIXELS": "lyrics/aevolution_pixels/LYRICS - 10-LÆ_030_DÆMON.txt",
+    "LÆ 037 INVISIBLE SPECTRUM PIXELS": "lyrics/aevolution_pixels/LYRICS - 11-LÆ_037_Invisible_Spectrum.txt",
+    "LÆ 038 THE BEIGE MATRIX PIXELS": "lyrics/aevolution_pixels/LYRICS - 12-LÆ_038_The_Beige_Matrix.txt"
+  },
   "coverId": "1lYONuttfYR4swC-cdVM8TwqU95Ef18qn"
 }

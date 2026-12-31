@@ -57,6 +57,16 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=13zO7cLxNGilKOjKPfrGnxpojyrOD_qkw"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "DO THE ALGORITHM PT2 - FALLOUT EDITION": "lyrics/aevolution_isotopia/LYRICS DO THE ALGORITHM PT2.txt",
+    "STAND BY YOUR BOT": "lyrics/aevolution_isotopia/LYRICS STAND BY YOUR BOT (Domestic Bliss).txt",
+    "BE GENTLE WITH MY PORT (MR. SPACEMAN)": "lyrics/aevolution_isotopia/LYRICS BE GENTLE WITH MY PORT (Mr.txt",
+    "GLOW UP (ATOM IS EVERYWHERE)": "lyrics/aevolution_isotopia/LYRICS GLOW UP (Atom Is Everywhere).txt",
+    "SYNTHETIC TEARS (MANKIND REDEFINED)": "lyrics/aevolution_isotopia/LYRICS SYNTHETIC TEARS (Mankind Redefined).txt",
+    "RUST DEVIL RUMBLE": "lyrics/aevolution_isotopia/LYRICS RUST DEVIL RUMBLE.txt",
+    "LASER SNIPER (IN THE SHADOWS)": "lyrics/aevolution_isotopia/LYRICS LASER SNIPER (In The Shadows).txt",
+    "GECKOS IN THE REACTOR": "lyrics/aevolution_isotopia/LYRICS GECKOS IN THE REACTOR.txt",
+    "QUANTUM QUENCH (THE NUKA-COLA ANTHEM)": "lyrics/aevolution_isotopia/LYRICS QUANTUM QUENCH (The Nuka-Cola Anthem).txt"
+  },
   "coverId": "1P7xcqxRKaBc-4mE0qujC1GDYcOdFArfD"
 }

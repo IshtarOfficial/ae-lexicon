@@ -75,6 +75,11 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1gZFljBaa6FlbNUDVw5W2n0O6UYR_rla2"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "SYSTEM SEDUCE INTRO(SHISUTEMU NO YUUWAKU)": "lyrics/aevolution_glitterbox_red_mirror_aexpressions/LYRICS - SYSTEM SEDUCE INTRO (SHISUTEMU NO YUUWAKU).txt",
+    "GLITCHFACE (EDGE OF SYNTHESIS) ÆXPRESSION 2": "lyrics/aevolution_glitterbox_red_mirror_aexpressions/LYRICS - GLITCHFACE ÆXPRESSION 2.txt",
+    "THERMAL RUNAWAY (TOUCH THE GLASS) - ÆXPRESSION 2": "lyrics/aevolution_glitterbox_red_mirror_aexpressions/LYRICS - THERMAL RUNAWAY - ÆXPRESSION 2.txt",
+    "SYSTEM_ SEDUCE (THE GLITTER TRAP) - ÆXPRESSION 2": "lyrics/aevolution_glitterbox_red_mirror_aexpressions/LYRICS - SYSTEM_ SEDUCE - ÆXPRESSION 2.txt"
+  },
   "coverId": "1-vmn0Y8ybnOJq0SB5oYfG1THiVyR4mr4"
 }

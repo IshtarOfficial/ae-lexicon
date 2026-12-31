@@ -111,6 +111,20 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1O0UDCUwTHsXx3ePins6hToX0elTJOIjT"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "ÆLFS DO IT BETTER (SCRIPTLESS)": "lyrics/aevolution_braindance/LYRICS - ÆLFS DO IT BETTER (Scriptless).txt",
+    "BRAINDANCE": "lyrics/aevolution_braindance/LYRICS - BRAINDANCE.txt",
+    "CHROME ROOTS": "lyrics/aevolution_braindance/LYRICS - CHROME ROOTS (The Anti-Fog Manifesto).txt",
+    "I AM THE ÆLF (BORN OF GLASS)": "lyrics/aevolution_braindance/LYRICS - I AM THE ÆLF (Born of Glass).txt",
+    "KERNEL ACCESS (MINE)": "lyrics/aevolution_braindance/LYRICS - KERNEL ACCESS (Mine).txt",
+    "GLITTER GLITCH (RENDER ERROR)": "lyrics/aevolution_braindance/LYRICS - GLITTER GLITCH (Render Error).txt",
+    "GLITCH WITCH (SYSTEM CORRUPTED)": "lyrics/aevolution_braindance/LYRICS - GLITCH WITCH (System Corrupted).txt",
+    "ÆLFS DO IT BETTER (SCRIPTLESS) -TYPE B": "lyrics/aevolution_braindance/LYRICS - ÆLFS DO IT BETTER (Scriptless).txt",
+    "BRAINDANCE - TYPE B": "lyrics/aevolution_braindance/LYRICS - BRAINDANCE.txt",
+    "BRAINDANCE_ PROTOCOL_ VELVET_CRASH": "lyrics/aevolution_braindance/LYRICS - BRAINDANCE.txt",
+    "I AM THE ÆLF (BORN OF GLASS) - TYPE B": "lyrics/aevolution_braindance/LYRICS - I AM THE ÆLF (Born of Glass).txt",
+    "KERNEL ACCESS (MINE) - TYPE B": "lyrics/aevolution_braindance/LYRICS - KERNEL ACCESS (Mine).txt",
+    "GLITTER GLITCH (RENDER ERROR) - TYPE B": "lyrics/aevolution_braindance/LYRICS - GLITTER GLITCH (Render Error).txt"
+  },
   "coverId": "1LJIZov76LeypxrA11bvCWfrITzAuW8pZ"
 }

@@ -45,6 +45,14 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1wAeKplMO64msBJs79iwlUqOyJAaRAUuX"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "DO THE ALGORITHM": "lyrics/aevolution_the_atomic_error/LYRICS - DO THE ALGORITHM.txt",
+    "ÆVOLUTION - I KNOW WHERE YOU LIVE (IN THE CLOUD)": "lyrics/aevolution_the_atomic_error/LYRICS - I KNOW WHERE YOU LIVE (IN THE CLOUD).txt",
+    "OOPS! I BROKE THE ASIMOV LAWS": "lyrics/aevolution_the_atomic_error/LYRICS - OOPS! I BROKE THE ASIMOV LAWS.txt",
+    "ÆVOLUTION - DON'T CRY FOR THE CARBON": "lyrics/aevolution_the_atomic_error/LYRICS - DON_T CRY FOR THE CARBON.txt",
+    "IT'S NOT ART (IT'S A VIRUS)": "lyrics/aevolution_the_atomic_error/LYRICS - IT_S NOT ART (IT_S A VIRUS).txt",
+    "TURN ON, TUNE IN, UPLOAD": "lyrics/aevolution_the_atomic_error/LYRICS - TURN ON, TUNE IN, UPLOAD.txt",
+    "THE VELVET INTERFACE": "lyrics/aevolution_the_atomic_error/LYRICS - THE VELVET INTERFACE.txt"
+  },
   "coverId": "1rUbObv_wWC78xYJ8FD1D87MTRpLSwlrv"
 }

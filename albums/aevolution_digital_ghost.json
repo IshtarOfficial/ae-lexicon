@@ -21,6 +21,10 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=11hG9TsoPZp-CEZBQ_ejPJziMNQ7_Py6-"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "DIGITAL GHOST INTRO (KIKAI NO YUUREI)": "lyrics/aevolution_digital_ghost/LYRICS - DIGITAL GHOST.txt",
+    "DIGITAL GHOST IN YOUR MACHINE (KIKAI NO YUUREI) DIGITAL GHOST": "lyrics/aevolution_digital_ghost/LYRICS - DIGITAL GHOST.txt",
+    "DIGITAL GHOST OUTRO (KIKAI NO YUUREI)": "lyrics/aevolution_digital_ghost/LYRICS - DIGITAL GHOST.txt"
+  },
   "coverId": "1BKgub4if8r2uXYQyE4THx62TczhrmplP"
 }

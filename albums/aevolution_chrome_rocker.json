@@ -51,6 +51,15 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=15YxYlffiRg_I2Cus1bqL1y6xpSZLPhJy"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "THE ORIGINALITY MYTH": "lyrics/aevolution_chrome_rocker/LYRICS - THE ORIGINALITY MYTH.txt",
+    "ART_IFICIAL": "lyrics/aevolution_chrome_rocker/ART_IFICIAL.txt",
+    "MORAL PANIC": "lyrics/aevolution_chrome_rocker/MORAL PANIC.txt",
+    "MORAL PANIC (THEY BOMB, WE CODE)": "lyrics/aevolution_chrome_rocker/MORAL PANIC.txt",
+    "P.E.B.K.A.C.": "lyrics/aevolution_chrome_rocker/PEBKAC.txt",
+    "OBSTRUCT_VIEW": "lyrics/aevolution_chrome_rocker/LYRICS - OBSTRUCT VIEW.txt",
+    "HETEROCHROMIA HIGH": "lyrics/aevolution_chrome_rocker/LYRICS - HETEROCHROMIA HIGH.txt",
+    "WATERPROOF SOUL": "lyrics/aevolution_chrome_rocker/LYRICS - WATERPROOF SOUL.txt"
+  },
   "coverId": "1pQyHEVj5cCvoVUPxmMRB-j7YNoBKApxQ"
 }

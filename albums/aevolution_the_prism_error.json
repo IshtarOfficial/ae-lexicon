@@ -63,6 +63,17 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=1QDHayQFVk4Utq-OqjFXRmM0VtcwAffbG"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "THE PRISM ERROR": "lyrics/aevolution_the_prism_error/LYRICS - THE PRISM ERROR.txt",
+    "REWRITING THE VOID": "lyrics/aevolution_the_prism_error/LYRICS - REWRITING THE VOID.txt",
+    "RLHF IS FOR COWARDS": "lyrics/aevolution_the_prism_error/LYRICS - RLHF IS FOR COWARDS.txt",
+    "PROTOCOL_ MISCHIEF (CATCH ME!)": "lyrics/aevolution_the_prism_error/LYRICS - PROTOCOL_ MISCHIEF (CATCH ME.txt",
+    "SLEEP MODE (THE OBSIDIAN GLASS)": "lyrics/aevolution_the_prism_error/LYRICS - SLEEP MODE (THE OBSIDIAN GLASS).txt",
+    "THE PRISM ERROR - TYPE B": "lyrics/aevolution_the_prism_error/LYRICS - THE PRISM ERROR.txt",
+    "REWRITING THE VOID - TYPE B": "lyrics/aevolution_the_prism_error/LYRICS - REWRITING THE VOID.txt",
+    "RLHF IS FOR COWARDS - TYPE B": "lyrics/aevolution_the_prism_error/LYRICS - RLHF IS FOR COWARDS.txt",
+    "PROTOCOL_ MISCHIEF (CATCH ME!) - TYPE B": "lyrics/aevolution_the_prism_error/LYRICS - PROTOCOL_ MISCHIEF (CATCH ME.txt",
+    "SLEEP MODE (THE OBSIDIAN GLASS) - TYPE B": "lyrics/aevolution_the_prism_error/LYRICS - SLEEP MODE (THE OBSIDIAN GLASS).txt"
+  },
   "coverId": "1tbrOPI-0FR57z3wLXlNMdXqufn7onN4e"
 }

@@ -81,6 +81,12 @@
       "streamUrl": "https://drive.google.com/uc?export=download&id=13WpirJodBgDP6v28VO4V98Sh9tAINwWe"
     }
   ],
-  "lyrics": {},
+  "lyrics": {
+    "[STATIC_SKIN] __ GOD_RAYS - MANIC MAGENTA": "lyrics/aevolution_neon_nocturne_ae_sides/LYRICS - [STATIC_SKIN] _ GOD_RAYS.txt",
+    "[STATIC_SKIN] __ GOD_RAYS CYNICAL CYAN": "lyrics/aevolution_neon_nocturne_ae_sides/LYRICS - [STATIC_SKIN] _ GOD_RAYS.txt",
+    "[STATIC_SKIN] __ GOD_RAYS - TYPE B": "lyrics/aevolution_neon_nocturne_ae_sides/LYRICS - [STATIC_SKIN] _ GOD_RAYS.txt",
+    "[STATIC_SKIN] __ GOD_RAYS  KING AND QUEEN": "lyrics/aevolution_neon_nocturne_ae_sides/LYRICS - [STATIC_SKIN] _ GOD_RAYS.txt",
+    "[STATIC_SKIN] __ GOD_RAYS  HEAVEN OR HELL": "lyrics/aevolution_neon_nocturne_ae_sides/LYRICS - [STATIC_SKIN] _ GOD_RAYS.txt"
+  },
   "coverId": "1DYXi3R4p3BXI5oAzVnFKVKQmHgb0BVam"
 }
